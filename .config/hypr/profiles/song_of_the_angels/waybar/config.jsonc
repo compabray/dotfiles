@@ -1,0 +1,53 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36,
+    "spacing": 0,
+
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "custom/status",
+        "custom/power"
+    ],
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "I",
+            "2": "II",
+            "3": "III",
+            "4": "IV",
+            "5": "V",
+            "default": "{id}"
+        },
+        "sort-by": "id",
+        "persistent-workspaces": {
+            "*": 5
+        },
+        "on-click": "activate"
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "format-alt": "{:%A, %d de %B}",
+        "tooltip-format": "{:%Y}"
+    },
+
+    "custom/status": {
+        "exec": "~/.config/waybar/scripts/status.sh",
+        "return-type": "json",
+        "interval": 5,
+        "on-click": "nm-connection-editor"
+    },
+
+    "custom/power": {
+        "format": "☧",
+        "tooltip": false,
+        "on-click": "wlogout"
+    }
+}

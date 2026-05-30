@@ -1,0 +1,100 @@
+/* ════════════════════════════════════════════
+   Canticum Angelorum — Song of the Angels
+   Paleta: bosque nocturno, manto azul, lino
+   Tipografía: Crimson Pro
+   ════════════════════════════════════════════ */
+
+* {
+    font-family: "Crimson Pro", "Noto Serif", serif;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: normal;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #0b100c;
+    border-bottom: 1px solid #1a2a1e;
+    color: #253028;
+}
+
+/* ── Tooltips ── */
+
+tooltip {
+    background-color: #0b100c;
+    border: 1px solid #1a2a1e;
+    border-radius: 0;
+    padding: 6px 12px;
+}
+
+tooltip label {
+    color: #8aaaa0;
+    font-size: 12px;
+}
+
+/* ── Workspaces ── */
+
+#workspaces {
+    margin-left: 4px;
+}
+
+#workspaces button {
+    color: #0b4f4a;
+    background: transparent;
+    padding: 0 8px;
+    margin: 0 1px;
+    min-width: 30px;
+    font-size: 13px;
+    transition: color 0.35s ease;
+}
+
+#workspaces button:hover {
+    background: transparent;
+    color: #00786f;
+    box-shadow: none;
+}
+
+#workspaces button.active{
+    background: transparent;
+    color: #b0c8c0;
+}
+
+/* ── Clock ── */
+
+#clock {
+    color: #96f7e4;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* ── Cross (wifi + battery) ── */
+
+#custom-status {
+    color: #00786f;
+    font-size: 20px;
+    padding: 0 6px;
+    transition: color 0.35s ease;
+}
+#custom-status:hover {
+    color: #96f7e4;
+}
+
+
+#custom-status.disconnected {
+    color: #00786f;
+}
+
+/* ── Chi-Rho (power) ── */
+
+#custom-power {
+    color: #00786f;
+    font-size: 20px;
+    padding: 0 14px 0 6px;
+    transition: color 0.35s ease;
+}
+
+#custom-power:hover {
+    color: #96f7e4;
+}
